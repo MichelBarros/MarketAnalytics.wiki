@@ -1,5 +1,9 @@
 # System description
+Personal use application for analysing assets in world markets. The system has de ability to analize any asset, of any market, based on an statistic analysis of the price, ADX, RSI and volume historical behavior. Each asset has its own statistic analysis of manipulation charts. The application can recognize manipulation charts in real time and do projections based on the statistic analysis of the asset for determinig the most probable manipulation chart.
 
+The system has an analytics engine to do probabilistic analysis, this draw manipulation charts and make projections on the graph.
+
+The application has access to historical data and request each day the last candle information. This information is requesting at the end of the day and added to the historical data.
 
 # Requirements
 
