@@ -1,0 +1,1 @@
+NOTE: Planet sacale service could be an option to implement in order to pass to a production environment (https://planetscale.com/, https://www.youtube.com/watch?v=XEY-7tKkPik). In case to use this service in a future implementation is necessary to redesign the ER model due to it doesn't support foreing keys.
