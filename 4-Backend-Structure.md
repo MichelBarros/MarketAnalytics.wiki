@@ -13,10 +13,10 @@ Unit testing structure:
 
 > Unit test
 > * Preparing data
-> * Mocks and stubs
-> * Business logic
-> * Verifying mocks
-> * Asserts
+> * Mocks and stubs configuration
+> * Business logic execution
+> * Validating mocks behaviour
+> * Validating results
 
 NOTES:
 * An option to deploy the backend application is Fl0 service (https://www.fl0.com/). In its free plan this allows deploy one project and a database with 3 GB storage, the additional database of this platform could be used as a complement service.
