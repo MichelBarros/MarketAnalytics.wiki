@@ -2,12 +2,12 @@ Market analytics backend will have the next structure:
 
 Project/Repository
 > Modules:
-> * App - Business logic
-> * Security - Secure login and resquests
-> * Core - Objects and DTO's
-> * Batch - Schesuled process to request assets price data
-> * Repository - Database and external services requests
-> * Mock - External services Mocks
+> * App (market-analytics-app) - Business logic
+> * Security (market-analytics-security) - Secure login and resquests
+> * Core (market-analytics-core) - Objects and DTO's
+> * Batch (market-analytics-batch) - Schesuled process to request assets price data
+> * Repository (market-analytics-repository) - Database and external services requests
+> * Mocks (market-analytics-mocks)  - External services Mocks
 
 Unit testing structure:
 
