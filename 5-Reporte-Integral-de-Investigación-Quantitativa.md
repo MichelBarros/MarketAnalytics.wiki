@@ -1,4 +1,3 @@
-````markdown
 # Proyecto Órbita
 ## Motor de Investigación de Comportamiento de Mercado
 
@@ -541,4 +540,3 @@ El sistema obtiene su ventaja de:
 4. Operar únicamente cuando existe evidencia estructural, direccional y contextual.
 
 El modelo queda validado para continuar hacia una fase de optimización y despliegue productivo.
-````
